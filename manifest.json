@@ -1,0 +1,22 @@
+{
+  "name": "Matriz de Eisenhower Acessível",
+  "short_name": "MatrizFoco",
+  "description": "Uma Matriz de Eisenhower construída para máxima acessibilidade visual e por voz.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f7f9fa",
+  "theme_color": "#005a9c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' fill='%23005a9c'/><text x='50%' y='55%' font-family='Arial' font-size='90' fill='white' text-anchor='middle' dominant-baseline='middle'>M</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' fill='%23005a9c'/><text x='50%' y='55%' font-family='Arial' font-size='220' fill='white' text-anchor='middle' dominant-baseline='middle'>M</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
